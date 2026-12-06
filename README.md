@@ -67,23 +67,6 @@ Business performance, sales trends, and revenue monitoring.
 
 ---
 
-## 📸 Additional Dashboard Projects
-
-![Dashboard 07](Screenshot%202026-12-01%20164028.png)
-
----
-
-![Dashboard 08](Screenshot%202026-12-01%20164109.png)
-
----
-
-![Dashboard 09](Screenshot%202026-12-01%20164125.png)
-
----
-
-![Dashboard 10](Screenshot%202026-12-01%20164219.png)
-
----
 
 ![Dashboard 11](WhatsApp%20Image%202026-10-22%20at%2022.06.56%20%281%29.jpeg)
 
