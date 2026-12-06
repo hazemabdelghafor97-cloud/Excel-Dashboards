@@ -67,15 +67,6 @@ Business performance, sales trends, and revenue monitoring.
 
 ---
 
-
-![Dashboard 11](WhatsApp%20Image%202026-10-22%20at%2022.06.56%20%281%29.jpeg)
-
----
-
-![Dashboard 12](WhatsApp%20Image%202026-10-22%20at%2022.06.56.jpeg)
-
----
-
 ## 🎯 Business Objectives
 
 - Improve operational efficiency.
