@@ -162,14 +162,6 @@ Construction project reporting designed to support project monitoring and operat
 
 ---
 
-### Inventory Dashboard
-
-Inventory analysis designed to support stock monitoring and inventory management decisions.
-
-![Inventory Dashboard](./inventory%20dashboard.png)
-
----
-
 # 📊 06. Business KPI Monitoring
 
 ### Key Metrics Overview
