@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:217346,100:00838F&height=220&section=header&text=Excel%20Dashboards&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Professional%20Data%20Analytics%20%26%20Business%20Intelligence%20Portfolio&descSize=15&descAlignY=58" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:217346,100:00838F&height=220&section=header&text=Excel%20Dashboards&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Professional%20Data%20Analytics%20and%20Business%20Intelligence%20Portfolio&descSize=15&descAlignY=58" alt="Excel Dashboards Portfolio" />
+
 
 # 📊 Excel Dashboards | Professional Portfolio
 
